@@ -31,8 +31,8 @@ const TR = {
       { i: "💾", t: "שמור להיסטוריה", d: "שמור שירים מוצלחים להיסטוריה (📜) כדי לזכור מה עבד. ייצא גיבוי בהגדרות." },
     ],
     skip: "דלג", next: "הבא", done: "סיום",
-    aboutTxt: "SunoPrep הוא כלי מתקדם להכנת שירים לפלטפורמת Suno AI.\n\nהכלי פותר את הבעיה המרכזית של שירה בשפות שסונו מתקשה בהן (עברית, ערבית, רוסית ועוד) באמצעות 4 מצבי המרה: תעתיק מלא ללטינית, היברידי, עברית מנוקדת מותאמת, ועברית ישירה.\n\nתכונות עיקריות:\n• 4 מצבי המרה לבחירה\n• בניית סגנון מוזיקלי עם ז'אנרים, סוג קול, BPM\n• סגנונות מועדפים אישיים (⭐)\n• תגיות מבנה שיר + תגיות קול (דואט, מקהלה...)\n• תבניות שיר מוכנות (פופ, ראפ, בלדה)\n• השמעה (TTS) עם שליטת מהירות\n• השוואה A/B בין מקור לתוצאה\n• מונה הברות לכל שורה\n• מילון מילים בעייתיות\n• היסטוריית שירים\n• הנחיית מבטא ישראלי אוטומטית\n• הדפסה, שיתוף, ייצוא/ייבוא גיבוי\n• ✨ אולפן שירים עם AI: רעיונות, 3 כיוונים, כלי שורה (חלופות, קיצור, חרוזים), שם לשיר וסגנון לסונו\n• 🎻 סדנת שיפור: מבקר AI נותן ציון, ושינוי נשמר רק אם הציון עלה\n• 🧐 מבקר ניקוד ששומר על האותיות\n• 📚 ספריית סגנונות: דירוג, הערות, קישורים, ״לנסות שוב״ ווריאציות AI\n• 🎯 כתיבה לפי הטעם שלך, 🧪 יומן ניסיונות בסונו, 💡 בנק רעיונות\n• 🎯 תיקון מילים שסונו הרס — נשמר ומתוקן אוטומטית\n• 📱 קטע לשורטס וחבילת יוטיוב\n• 🎲 שיר בלי AI — מיידי, בלי אינטרנט ובלי מכסה\n• 💻 AI מקומי (LM Studio + DictaLM עברי) וגיבוי חינמי (Groq, OpenRouter)\n• 🎤 השירים שלי: מאגר השירים שלך — שיר חדש ברוח שלך או רמיקס של השורות שלך\n• 5 שפות ממשק, 9 שפות מקור\n• 5 ערכות צבע + מצב יום/לילה\n• עובד בדפדפן — בלי שרת, בלי התקנה",
-    ver: "גרסה 10.6", back: "← חזרה לדף הבית",
+    aboutTxt: "SunoPrep הוא כלי מתקדם להכנת שירים לפלטפורמת Suno AI.\n\nהכלי פותר את הבעיה המרכזית של שירה בשפות שסונו מתקשה בהן (עברית, ערבית, רוסית ועוד) באמצעות 4 מצבי המרה: תעתיק מלא ללטינית, היברידי, עברית מנוקדת מותאמת, ועברית ישירה.\n\nתכונות עיקריות:\n• 4 מצבי המרה לבחירה\n• בניית סגנון מוזיקלי עם ז'אנרים, סוג קול, BPM\n• סגנונות מועדפים אישיים (⭐)\n• תגיות מבנה שיר + תגיות קול (דואט, מקהלה...)\n• תבניות שיר מוכנות (פופ, ראפ, בלדה)\n• השמעה (TTS) עם שליטת מהירות\n• השוואה A/B בין מקור לתוצאה\n• מונה הברות לכל שורה\n• מילון מילים בעייתיות\n• היסטוריית שירים\n• הנחיית מבטא ישראלי אוטומטית\n• הדפסה, שיתוף, ייצוא/ייבוא גיבוי\n• ✨ אולפן שירים עם AI: רעיונות, 3 כיוונים, כלי שורה (חלופות, קיצור, חרוזים), שם לשיר וסגנון לסונו\n• 🎻 סדנת שיפור: מבקר AI נותן ציון, ושינוי נשמר רק אם הציון עלה\n• 🧐 מבקר ניקוד ששומר על האותיות\n• 📚 ספריית סגנונות: דירוג, הערות, קישורים, ״לנסות שוב״ ווריאציות AI\n• 🎯 כתיבה לפי הטעם שלך, 🧪 יומן ניסיונות בסונו, 💡 בנק רעיונות\n• 🎯 תיקון מילים שסונו הרס — נשמר ומתוקן אוטומטית\n• 📱 קטע לשורטס וחבילת יוטיוב\n• 🎲 שיר בלי AI — מיידי, בלי אינטרנט ובלי מכסה\n• 💻 AI מקומי (LM Studio + DictaLM עברי) וגיבוי חינמי (Groq, OpenRouter)\n• 📥 קבלת שירים וסגנונות ישר מאולפן AppNest\n• 🎤 השירים שלי: מאגר השירים שלך — שיר חדש ברוח שלך או רמיקס של השורות שלך\n• 5 שפות ממשק, 9 שפות מקור\n• 5 ערכות צבע + מצב יום/לילה\n• עובד בדפדפן — בלי שרת, בלי התקנה",
+    ver: "גרסה 10.7", back: "← חזרה לדף הבית",
     errCon: "שגיאה בחיבור. נסה שוב.", shareMsg: "נסו את SunoPrep — כלי מתקדם להכנת שירים לסונו AI! 🎤🎵",
     prevSty: "Style:", custLbl: "סגנון מותאם אישית:",
     delAll: "מחיקת כל הנתונים", delConf: "לחץ שוב לאישור", deleted: "נמחק",
@@ -68,7 +68,7 @@ const TR = {
     ],
     skip: "Skip", next: "Next", done: "Done",
     aboutTxt: "SunoPrep is an advanced tool for preparing songs for Suno AI.\n\nIt solves the core problem of singing in languages Suno struggles with (Hebrew, Arabic, Russian, etc.) through 4 conversion modes: full Latin transliteration, hybrid, optimized Hebrew with nikud, and direct Hebrew.\n\nKey features:\n• 4 conversion modes\n• Music style builder with genres, voice types, BPM\n• Personal favorite styles (⭐)\n• Song structure + voice tags (duet, choir...)\n• Ready-made song templates (Pop, Rap, Ballad)\n• TTS playback with speed control\n• A/B comparison between source and result\n• Syllable counter per line\n• Problem words dictionary\n• Song history\n• Auto Israeli accent hint\n• Print, share, export/import backup\n• ✨ AI song studio, auto-refine with a critic, nikud reviewer\n• 5 UI languages, 9 source languages\n• 5 color themes + day/night mode\n• Runs in browser — no server, no install",
-    ver: "Version 10.6", back: "← Back to home",
+    ver: "Version 10.7", back: "← Back to home",
     errCon: "Connection error. Try again.", shareMsg: "Try SunoPrep — advanced song prep for Suno AI! 🎤🎵",
     prevSty: "Style:", custLbl: "Custom style:",
     delAll: "Delete all data", delConf: "Click again to confirm", deleted: "Deleted",
@@ -120,7 +120,7 @@ const TR = {
       { i: "📋", t: "Copiar", d: "Lyrics y Style separados" },
     ],
     skip: "Saltar", next: "Siguiente", done: "Listo",
-    aboutTxt: "Herramienta avanzada para preparar canciones para Suno AI. 4 modos de conversión, constructor de estilos, historial, diccionario de palabras problemáticas.", ver: "v10.6", back: "← Volver",
+    aboutTxt: "Herramienta avanzada para preparar canciones para Suno AI. 4 modos de conversión, constructor de estilos, historial, diccionario de palabras problemáticas.", ver: "v10.7", back: "← Volver",
     errCon: "Error.", shareMsg: "¡Prueba SunoPrep!",
     prevSty: "Style:", custLbl: "Personalizado:",
     delAll: "Borrar todo", delConf: "Confirma", deleted: "Borrado",
@@ -146,7 +146,7 @@ const TR = {
       { i: "📋", t: "انسخ", d: "Lyrics و Style منفصلين" },
     ],
     skip: "تخطي", next: "التالي", done: "تم",
-    aboutTxt: "أداة متقدمة لإعداد أغاني Suno AI. 4 أوضاع تحويل، منشئ أنماط، سجل الأغاني، قاموس الكلمات المشكلة.", ver: "v10.6", back: "← العودة",
+    aboutTxt: "أداة متقدمة لإعداد أغاني Suno AI. 4 أوضاع تحويل، منشئ أنماط، سجل الأغاني، قاموس الكلمات المشكلة.", ver: "v10.7", back: "← العودة",
     errCon: "خطأ.", shareMsg: "جرّب SunoPrep!",
     prevSty: "Style:", custLbl: "مخصص:",
     delAll: "حذف الكل", delConf: "مرة أخرى", deleted: "تم الحذف",
@@ -1626,6 +1626,42 @@ ${text}`;
     addSongs(all, "מהקבצים"); setMsAdd(null);
   };
   const importFromProjects = () => addSongs(projects.filter(p => (p.src || "").trim()).map(p => newSong({ title: p.name, lyrics: p.src.trim(), style: p.styTxt || "" })), "מהפרויקטים");
+  /* 📥 10.7 — שירים שהגיעו מאולפן AppNest בקישור (#studio=...). שום דבר לא נכנס בלי אישור. */
+  const [studioIn, setStudioIn] = useState(null);
+  useEffect(() => {
+    const read = async () => {
+      const m = (window.location.hash || "").match(/^#studio=([\w-]+)$/); if (!m) return;
+      try { window.history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) {}
+      try {
+        const bin = atob(m[1].replace(/-/g, "+").replace(/_/g, "/")), u = Uint8Array.from(bin, ch => ch.charCodeAt(0));
+        const d = JSON.parse(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text());
+        const str = (v, n) => (typeof v === "string" ? v : "").slice(0, n);
+        const songs = (Array.isArray(d.songs) ? d.songs : []).slice(0, 1000).map(x => ({ title: str(x?.title, 60), lyrics: str(x?.lyrics, 20000).trim(), style: str(x?.style, 2000).trim(), rating: Math.max(0, Math.min(5, Math.round(Number(x?.rating) || 0))) })).filter(x => x.lyrics);
+        if (d.app !== "appnest-studio" || !songs.length) throw new Error("empty");
+        setStudioIn(songs);
+      } catch (e) { setErr("לא הצלחתי לקרוא את השירים מהאולפן. נסה שוב, או ייבא מקובץ: השירים שלי ← 📂 מקבצי טקסט."); }
+    };
+    read(); window.addEventListener("hashchange", read);
+    // לשונית SunoPrep אחרת שפתוחה לא תדרוס את מה שנוסף כאן
+    const sync = (e) => { try { if (e.key === "sunoprep_my_songs" && e.newValue) setMySongs(JSON.parse(e.newValue)); if (e.key === "sunoprep_style_lib" && e.newValue) setStyleLib(JSON.parse(e.newValue)); } catch (x) {} };
+    window.addEventListener("storage", sync);
+    return () => { window.removeEventListener("hashchange", read); window.removeEventListener("storage", sync); };
+  }, []);
+  const acceptStudio = () => {
+    const key = (v) => (v || "").replace(/\s+/g, " ").trim(), fresh = [], byKey = new Map(mySongs.map(x => [key(x.lyrics), x])); let updated = 0;
+    const next = new Map();
+    studioIn.forEach(x => {
+      const old = byKey.get(key(x.lyrics));
+      if (!old) { const n = newSong({ ...x, title: x.title || guessTitle(x.lyrics), tags: ["אולפן"] }); fresh.push(n); byKey.set(key(x.lyrics), n); }
+      else if ((!old.style && x.style) || (!old.rating && x.rating)) { next.set(old.id, { style: old.style || x.style, rating: old.rating || x.rating }); updated++; } // רק משלים מה שחסר
+    });
+    setMySongs(prev => [...fresh, ...prev.map(x => next.has(x.id) ? { ...x, ...next.get(x.id) } : x)]);
+    const have = new Set(styleLib.map(x => key(x.style).toLowerCase())), styles = new Map();
+    studioIn.filter(x => x.style).forEach(x => { const k = key(x.style).toLowerCase(); if (have.has(k)) return; const e = styles.get(k); if (e) { if (!e.songs.includes(x.title)) e.songs.push(x.title); e.rating = Math.max(e.rating, x.rating); } else styles.set(k, newLibEntry(x.style, { name: x.title, rating: x.rating, songs: [x.title], tags: ["אולפן"] })); });
+    if (styles.size) setStyleLib(prev => [...styles.values(), ...prev]);
+    setMsMsg(`✅ מהאולפן: נוספו ${fresh.length} שירים ו-${styles.size} סגנונות${updated ? ` · הושלמו פרטים ב-${updated} שירים` : ""}${studioIn.length - fresh.length - updated > 0 ? ` · ${studioIn.length - fresh.length - updated} כבר היו` : ""}`);
+    setStudioIn(null); setScr("mysongs");
+  };
   const toggleSel = (id) => setSongSel(prev => prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]);
 
   const inspireMe = async () => {
@@ -2442,6 +2478,17 @@ ${src}`;
   }
 
   /* ── AI SETUP ── */
+  if (studioIn) { const ns = new Set(studioIn.filter(x => x.style).map(x => x.style.toLowerCase())).size; return (
+    <div style={{ background: bg, color: tx, minHeight: "100vh", direction: "rtl", fontFamily: "'Segoe UI',sans-serif", padding: "18px 14px 40px", maxWidth: 720, margin: "0 auto" }}>
+      <div style={{ padding: 16, borderRadius: 16, background: cd, border: `2px solid ${c.a}` }}>
+        <div style={{ fontWeight: 800, fontSize: 19 }}>📥 הגיעו שירים מאולפן AppNest</div>
+        <div style={{ fontSize: 13, color: sb, marginTop: 6, lineHeight: 1.7 }}>{studioIn.length} שירים ייכנסו ל"השירים שלי", ו-{ns} סגנונות לספריית הסגנונות. מה שכבר יש לך לא יוכפל ולא יימחק.</div>
+        <div style={{ marginTop: 10, maxHeight: "50vh", overflow: "auto" }}>{studioIn.map((x, i) => <div key={i} style={{ padding: "8px 0", borderTop: `1px solid ${bd}` }}><b>{x.title || guessTitle(x.lyrics)}</b> {x.rating > 0 && <span style={{ color: c.a }}>{"★".repeat(x.rating)}</span>}<div dir="auto" style={{ fontSize: 12, color: sb }}>{x.style || "(בלי סגנון)"}</div></div>)}</div>
+        <div style={{ display: "flex", gap: 8, marginTop: 14 }}><B pri onClick={acceptStudio}>📥 הוסף למאגר</B><B onClick={() => setStudioIn(null)}>ביטול</B></div>
+      </div>
+      {err && <div style={{ marginTop: 10, color: "#E55" }}>{err}</div>}
+    </div>); }
+
   if (scr === "aisetup") {
     const st = SETUP_STEPS[uLang] || SETUP_STEPS.en;
     const badgeColor = (bt) => bt === "free" ? { bg: "#0F6E5622", fg: "#3DAA7D" } : bt === "paid" ? { bg: `${c.a}22`, fg: c.a } : { bg: `${sb}22`, fg: sb };
@@ -4169,7 +4216,7 @@ ${performanceCard.verse} verses, ${performanceCard.chorus} chorus, ${performance
         <span style={{ flex: 1 }}>⚠️ {err}</span><span style={{ opacity: .7 }}>✕</span>
       </div>}
         <div style={{ textAlign: "center", padding: "14px 0 6px", borderTop: `1px solid ${bd}`, fontSize: 10, color: sb }}>
-          SunoPrep 10.6 by Barak Aflalo — © AppNest 2026
+          SunoPrep 10.7 by Barak Aflalo — © AppNest 2026
         </div>
       </div>
     </div>
